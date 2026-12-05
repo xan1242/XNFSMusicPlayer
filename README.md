@@ -1,3 +1,24 @@
+# PROJECT ARCHIVAL
+
+This project has been archived due to it no longer being in active development.
+
+While it was serviceable at the time of release, my own coding standards have changed drastically and I no longer consider this acceptable.
+
+This entire codebase needs a rewrite and a redo as it is very crude and only works with specific versions of the games.
+
+Moreover, the landscape in modding and programming as a whole has changed drastically. 
+
+There are much better ways to implement these features, so should anyone consider making a newer version of this, please only use this as a starting point for clues and not as a basis for your new project.
+
+I may release something much better than this later in the future. As it is right now, I no longer have the time to actively work on this (due to other projects I'm working on and a lack of incentive).
+
+---
+---
+---
+---
+---
+---
+
 # Xan's NFS Music Player
 
 This is a custom music player replacement and a BASS library interface for NFS.
@@ -119,8 +140,6 @@ In this file you can define which EventID is tied to which file precisely, so if
 - integrate BASS FX to restore the LPF effect on SpeedBreaker
 
 ## CREDITS
-
-ThirteenAG - for the [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) and the injector and IniReader
 
 [Un4seen Developments Ltd.](http://www.un4seen.com/) (Ian Luck) - BASS library, BASSMIDI and BASSFLAC addons
 
